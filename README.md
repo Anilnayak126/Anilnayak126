@@ -16,7 +16,7 @@
 </div>
 
 <div align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=33FF33&center=true&vCenter=true&width=900&height=100&lines=Data+Structures+%26+Algorithms+Expert;Full+Stack+Developer;MLOps+%7C+LLMOps+%7C+AI+Infrastructure;Competitive+Programming+Specialist;Building+Optimized+Deployment+Pipelines;LeetCode+%7C+Codeforces+%7C+CodeChef;System+Design+Architect;Cloud+Infrastructure+%28AWS+VPC%29" alt="DSA Typing Animation" />
+ <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=33FF33&center=true&vCenter=true&width=900&height=100&lines=Python+Backend+Engineer;FastAPI+%7C+Django+%7C+PostgreSQL;AWS+%7C+Serverless+Architecture;Event-Driven+Systems+%7C+Microservices;Multi-Tenant+Backend+Systems;Cloud+Infrastructure+%7C+CI%2FCD;System+Design+%7C+MLOps+%7C+LLMOps;Open+to+Work" alt="Professional Overview Typing Animation" />
 
   <svg width="900" height="2" xmlns="http://www.w3.org/2000/svg">
     <line x1="0" y1="1" x2="900" y2="1" stroke="#33FF33" stroke-width="2" stroke-dasharray="5,5" />
@@ -24,8 +24,12 @@
 
   <div style="max-width: 900px; margin: 20px auto; padding: 20px; background: rgba(51, 255, 51, 0.1); border-radius: 10px; border-left: 4px solid #33FF33;">
     <p style="font-size: 18px; line-height: 1.6; color: #e0e0e0;">
-      I'm a <span style="color: #33FF33; font-weight: bold;">Python Full Stack Developer</span> at <span style="color: #33FF33; font-weight: bold;">RSB Healthcare Consulting</span>, actively transitioning into <span style="color: #33FF33; font-weight: bold;">MLOps, LLMOps, and AI Infrastructure</span>. I specialize in designing scalable systems, optimizing cloud infrastructure (AWS VPC Endpoints, NAT Gateways), and building production-grade deployment pipelines. I love solving complex problems and transforming ideas into resilient, AI-driven solutions.
+      I'm a <strong>Python Backend Engineer</strong> with professional experience building scalable REST APIs, multi-tenant backend systems, serverless applications, and event-driven architectures using Python, FastAPI, Django, SQLAlchemy, and PostgreSQL. I have worked with AWS Lambda, API Gateway, SQS, Dead Letter Queues (DLQs), EventBridge, ECS, ECR, AWS Batch, RDS, and RDS Proxy to build asynchronous processing workflows and reliable cloud-based backend services. My experience also includes AWS infrastructure, IAM database authentication, VPC Endpoints, NAT Gateways, Redis, microservices, Docker, and CI/CD pipelines using GitHub Actions. I'm passionate about system design, clean architecture, and building maintainable, reliable software, with an interest in MLOps, LLMOps, and AI infrastructure.
     </p>
+    <p align="center">
+      <img src="https://img.shields.io/badge/Open%20to%20Work-2EA44F?style=for-the-badge" alt="Open to Work"/>
+    </p>
+    <p align="center"><strong>Open to Work</strong> — actively seeking Python Backend Engineer and Software Engineer opportunities.</p>
   </div>
 
 </div>
@@ -209,7 +213,7 @@ Loading weekly coding stats...
 **Feel free to get in touch through any platform below:**
 
 <p align="center">
-    <a href="mailto:nayakanil43603@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> 
+    <a href="mailto:anil.nayak.dev@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"></a> 
     <a href="https://www.linkedin.com/in/anil-kumar-nayak"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
     <a href="https://github.com/Anilnayak126"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> 
     <a href="https://anilzportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a> 
