@@ -94,12 +94,25 @@ Stars count public repositories I own, excluding forks. Streaks count consecutiv
 
 [![Isometric contribution calendar for the last 26 calendar weeks, including the current week. Taller, brighter columns indicate higher GitHub activity levels.](assets/generated/activity.svg)](https://github.com/Anilnayak126)
 
-## Get in touch
+<h2 align="center">Get in touch</h2>
 
-Have a backend role, an AI integration challenge or feedback on one of my projects? **[Email me at anil.nayak.dev@proton.me](mailto:anil.nayak.dev@proton.me)**.
+<p align="center">
+  I'd love to hear about backend roles, AI integrations or your experience using one of my projects.
+</p>
 
-| Find me online | Links |
-| --- | --- |
-| Work and projects | [LinkedIn](https://www.linkedin.com/in/anil-kumar-nayak) · [Portfolio](https://anilzportfolio.netlify.app/) · [GitHub](https://github.com/Anilnayak126) |
-| Writing and coding | [Medium](https://medium.com/@nayakanil43603) · [HackerRank](https://www.hackerrank.com/nayakanil43603) |
-| Support my work | [Buy Me a Coffee](https://buymeacoffee.com/anilnayak) |
+<p align="center">
+  <a href="mailto:anil.nayak.dev@proton.me"><img src="assets/contact/email.svg" alt="Email me" width="140"></a>
+  <a href="https://anilzportfolio.netlify.app/"><img src="assets/contact/portfolio.svg" alt="Portfolio" width="140"></a>
+</p>
+
+<p align="center">
+  <a href="mailto:anil.nayak.dev@proton.me">anil.nayak.dev@proton.me</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anil-kumar-nayak">LinkedIn</a> ·
+  <a href="https://github.com/Anilnayak126">GitHub</a> ·
+  <a href="https://medium.com/@nayakanil43603">Medium</a> ·
+  <a href="https://www.hackerrank.com/nayakanil43603">HackerRank</a> ·
+  <a href="https://buymeacoffee.com/anilnayak">Buy Me a Coffee</a>
+</p>

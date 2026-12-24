@@ -1,0 +1,36 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324" font-family="Arial, sans-serif" fill="#eef8ff">
+<defs>
+<radialGradient id="sky" cx="77%" cy="46%" r="69%"><stop stop-color="#163b7c"/><stop offset=".48" stop-color="#101e42"/><stop offset="1" stop-color="#070f23"/></radialGradient>
+<linearGradient id="ice" x2="1" y2="1"><stop stop-color="#95ffff"/><stop offset=".45" stop-color="#209dfa"/><stop offset="1" stop-color="#8254ff"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#365bb2"/><stop offset="1" stop-color="#111938"/></linearGradient>
+<pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 16L32 0 64 16 32 32Z" fill="none" stroke="#69baff" opacity=".12"/></pattern>
+<g id="chip" stroke-linejoin="round" stroke-width="1.3">
+<path d="M-100 0V14L0 64 100 14V0" fill="url(#glass)" stroke="#5286ee"/>
+<path d="M-100 0L0-50 100 0 0 50Z" fill="#182e65" stroke="#88daff"/>
+<path d="M-84 0L0-42 84 0 0 42Z" fill="url(#ice)" opacity=".35"/>
+<path d="M-80 16l20 10m4 2 5 2" stroke="#6effff" stroke-width="3"/></g>
+</defs>
+<rect width="960" height="324" rx="22" fill="url(#sky)"/>
+<path d="M500 0H940Q960 0 960 22V302Q960 324 940 324H500Z" fill="url(#grid)"/>
+<g transform="translate(740 172)">
+<g fill="none" stroke="#65caff">
+<ellipse rx="178" ry="86" opacity=".55" stroke-dasharray="3 6"/>
+<ellipse rx="155" ry="74" opacity=".4"/>
+<path d="M-196 68L-156 48 -156 24 -80 -14M175-71L129-48V-28L70 2M-162-72L-58-20M180 70L80 20" stroke-width="2" stroke-dasharray="20 4 4 4"><animate attributeName="stroke-dashoffset" from="64" to="0" dur="6s" repeatCount="indefinite"/></path></g>
+<g transform="translate(-157 32)"><use xlink:href="#chip" transform="scale(.26)"/><circle r="10" fill="#53ffff" opacity=".25"/><circle r="5" fill="#bfffff"/></g>
+<g transform="translate(142 -54)"><use xlink:href="#chip" transform="scale(.26)"/><circle r="10" fill="#53ffff" opacity=".25"/><circle r="5" fill="#bfffff"/></g>
+<g transform="translate(-139 -61)"><use xlink:href="#chip" transform="scale(.26)"/><circle r="10" fill="#53ffff" opacity=".25"/><circle r="5" fill="#bfffff"/></g>
+<g transform="translate(152 53)"><use xlink:href="#chip" transform="scale(.26)"/><circle r="10" fill="#53ffff" opacity=".25"/><circle r="5" fill="#bfffff"/></g>
+<use xlink:href="#chip" y="48"/><use xlink:href="#chip" y="29"/><use xlink:href="#chip" y="10"/>
+<g stroke="#90ffff" stroke-linejoin="round">
+<path d="M-68-78L0-112 68-78V0L0 34 -68 0Z" fill="url(#ice)" fill-opacity=".69"/>
+<path d="M-68-78L0-44 68-78 0-112Z" fill="#72ecff" fill-opacity=".45"/>
+<path d="M0-44V34L68 0V-78Z" fill="#4228c0" fill-opacity=".45"/>
+<path d="M-49-51L-21-74 31-64 48-27 0 8 -49-51 -37-12 31-64 0-29 -21-74 -37-12 0 8 0-29 48-27 -37-12M-49-51L0-29" fill="none"/>
+</g><circle cx="-49" cy="-51" r="10" fill="#8cffff" opacity=".28"/><circle cx="-49" cy="-51" r="4" fill="white"/><circle cx="-21" cy="-74" r="10" fill="#8cffff" opacity=".28"/><circle cx="-21" cy="-74" r="4" fill="white"/><circle cx="31" cy="-64" r="10" fill="#8cffff" opacity=".28"/><circle cx="31" cy="-64" r="4" fill="white"/><circle cx="48" cy="-27" r="10" fill="#8cffff" opacity=".28"/><circle cx="48" cy="-27" r="4" fill="white"/><circle cx="0" cy="8" r="10" fill="#8cffff" opacity=".28"/><circle cx="0" cy="8" r="4" fill="white"/><circle cx="-37" cy="-12" r="10" fill="#8cffff" opacity=".28"/><circle cx="-37" cy="-12" r="4" fill="white"/><circle cx="0" cy="-29" r="10" fill="#8cffff" opacity=".28"/><circle cx="0" cy="-29" r="4" fill="white"/></g>
+<g transform="translate(46 36)">
+<path d="M0 65l13-13m-4 13 13-13m-4 13 13-13" stroke="#56efff" stroke-width="4"/>
+<text x="46" y="65" font-size="16" letter-spacing="3" fill="#8de9ff">PYTHON BACKEND ENGINEER</text>
+<text y="147" font-size="55" font-weight="bold" letter-spacing="-2">Anil Kumar Nayak</text>
+<text y="193" font-size="24" fill="#c3d7fc">Backend systems for AI applications</text>
+</g></svg>
