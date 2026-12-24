@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="960" height="320" viewBox="0 0 960 320" font-family="Arial, sans-serif" fill="#ecfaff">
+<title>15 active days from 2026-06-28 through 2026-12-24</title>
+<rect width="960" height="320" rx="22" fill="#081329"/>
+<text x="40" y="48" font-size="26" font-weight="bold">15 active days</text>
+<text x="920" y="47" text-anchor="end" font-size="20" fill="#a3cafa">28 Jun 2026 — 24 Dec 2026</text>
+<defs>
+<g id="day0" fill="#243859">
+<path d="M-14 -3l14 -8 14 8v3l-14 8-14-8Z"/>
+<path d="M-14 -3l14 8v3l-14-8Z" fill="#000" opacity=".23"/>
+<path d="M14 -3l-14 8v3l14-8Z" fill="#000" opacity=".45"/></g>
+<g id="day1" fill="#4266da">
+<path d="M-14 -13l14 -8 14 8v13l-14 8-14-8Z"/>
+<path d="M-14 -13l14 8v13l-14-8Z" fill="#000" opacity=".23"/>
+<path d="M14 -13l-14 8v13l14-8Z" fill="#000" opacity=".45"/></g>
+<g id="day2" fill="#328efa">
+<path d="M-14 -23l14 -8 14 8v23l-14 8-14-8Z"/>
+<path d="M-14 -23l14 8v23l-14-8Z" fill="#000" opacity=".23"/>
+<path d="M14 -23l-14 8v23l14-8Z" fill="#000" opacity=".45"/></g>
+<g id="day3" fill="#26cde6">
+<path d="M-14 -33l14 -8 14 8v33l-14 8-14-8Z"/>
+<path d="M-14 -33l14 8v33l-14-8Z" fill="#000" opacity=".23"/>
+<path d="M14 -33l-14 8v33l14-8Z" fill="#000" opacity=".45"/></g>
+<g id="day4" fill="#8bfff0">
+<path d="M-14 -43l14 -8 14 8v43l-14 8-14-8Z"/>
+<path d="M-14 -43l14 8v43l-14-8Z" fill="#000" opacity=".23"/>
+<path d="M14 -43l-14 8v43l14-8Z" fill="#000" opacity=".45"/></g>
+</defs>
+<use xlink:href="#day0" x="140" y="105"/>
+<use xlink:href="#day0" x="125" y="121"/>
+<use xlink:href="#day1" x="110" y="137"/>
+<use xlink:href="#day0" x="95" y="153"/>
+<use xlink:href="#day0" x="80" y="169"/>
+<use xlink:href="#day0" x="65" y="185"/>
+<use xlink:href="#day2" x="50" y="201"/>
+<use xlink:href="#day0" x="171" y="107"/>
+<use xlink:href="#day0" x="156" y="123"/>
+<use xlink:href="#day0" x="141" y="139"/>
+<use xlink:href="#day0" x="126" y="155"/>
+<use xlink:href="#day0" x="111" y="171"/>
+<use xlink:href="#day0" x="96" y="187"/>
+<use xlink:href="#day0" x="81" y="203"/>
+<use xlink:href="#day0" x="202" y="109"/>
+<use xlink:href="#day0" x="187" y="125"/>
+<use xlink:href="#day0" x="172" y="141"/>
+<use xlink:href="#day1" x="157" y="157"/>
+<use xlink:href="#day1" x="142" y="173"/>
+<use xlink:href="#day0" x="127" y="189"/>
+<use xlink:href="#day0" x="112" y="205"/>
+<use xlink:href="#day0" x="233" y="111"/>
+<use xlink:href="#day0" x="218" y="127"/>
+<use xlink:href="#day0" x="203" y="143"/>
+<use xlink:href="#day0" x="188" y="159"/>
+<use xlink:href="#day0" x="173" y="175"/>
+<use xlink:href="#day1" x="158" y="191"/>
+<use xlink:href="#day0" x="143" y="207"/>
+<use xlink:href="#day0" x="264" y="113"/>
+<use xlink:href="#day0" x="249" y="129"/>
+<use xlink:href="#day0" x="234" y="145"/>
+<use xlink:href="#day0" x="219" y="161"/>
+<use xlink:href="#day0" x="204" y="177"/>
+<use xlink:href="#day0" x="189" y="193"/>
+<use xlink:href="#day0" x="174" y="209"/>
+<use xlink:href="#day0" x="295" y="115"/>
+<use xlink:href="#day0" x="280" y="131"/>
+<use xlink:href="#day0" x="265" y="147"/>
+<use xlink:href="#day0" x="250" y="163"/>
+<use xlink:href="#day0" x="235" y="179"/>
+<use xlink:href="#day0" x="220" y="195"/>
+<use xlink:href="#day0" x="205" y="211"/>
+<use xlink:href="#day0" x="326" y="117"/>
+<use xlink:href="#day0" x="311" y="133"/>
+<use xlink:href="#day0" x="296" y="149"/>
+<use xlink:href="#day0" x="281" y="165"/>
+<use xlink:href="#day0" x="266" y="181"/>
+<use xlink:href="#day0" x="251" y="197"/>
+<use xlink:href="#day0" x="236" y="213"/>
+<use xlink:href="#day0" x="357" y="119"/>
+<use xlink:href="#day0" x="342" y="135"/>
+<use xlink:href="#day0" x="327" y="151"/>
+<use xlink:href="#day0" x="312" y="167"/>
+<use xlink:href="#day0" x="297" y="183"/>
+<use xlink:href="#day0" x="282" y="199"/>
+<use xlink:href="#day0" x="267" y="215"/>
+<use xlink:href="#day0" x="388" y="121"/>
+<use xlink:href="#day0" x="373" y="137"/>
+<use xlink:href="#day0" x="358" y="153"/>
+<use xlink:href="#day0" x="343" y="169"/>
+<use xlink:href="#day0" x="328" y="185"/>
+<use xlink:href="#day0" x="313" y="201"/>
+<use xlink:href="#day0" x="298" y="217"/>
+<use xlink:href="#day0" x="419" y="123"/>
+<use xlink:href="#day0" x="404" y="139"/>
+<use xlink:href="#day0" x="389" y="155"/>
+<use xlink:href="#day0" x="374" y="171"/>
+<use xlink:href="#day0" x="359" y="187"/>
+<use xlink:href="#day0" x="344" y="203"/>
+<use xlink:href="#day0" x="329" y="219"/>
+<use xlink:href="#day0" x="450" y="125"/>
+<use xlink:href="#day0" x="435" y="141"/>
+<use xlink:href="#day0" x="420" y="157"/>
+<use xlink:href="#day0" x="405" y="173"/>
+<use xlink:href="#day0" x="390" y="189"/>
+<use xlink:href="#day0" x="375" y="205"/>
+<use xlink:href="#day0" x="360" y="221"/>
+<use xlink:href="#day0" x="481" y="127"/>
+<use xlink:href="#day0" x="466" y="143"/>
+<use xlink:href="#day0" x="451" y="159"/>
+<use xlink:href="#day0" x="436" y="175"/>
+<use xlink:href="#day0" x="421" y="191"/>
+<use xlink:href="#day0" x="406" y="207"/>
+<use xlink:href="#day0" x="391" y="223"/>
+<use xlink:href="#day0" x="512" y="129"/>
+<use xlink:href="#day0" x="497" y="145"/>
+<use xlink:href="#day0" x="482" y="161"/>
+<use xlink:href="#day0" x="467" y="177"/>
+<use xlink:href="#day0" x="452" y="193"/>
+<use xlink:href="#day0" x="437" y="209"/>
+<use xlink:href="#day0" x="422" y="225"/>
+<use xlink:href="#day0" x="543" y="131"/>
+<use xlink:href="#day0" x="528" y="147"/>
+<use xlink:href="#day0" x="513" y="163"/>
+<use xlink:href="#day1" x="498" y="179"/>
+<use xlink:href="#day1" x="483" y="195"/>
+<use xlink:href="#day0" x="468" y="211"/>
+<use xlink:href="#day0" x="453" y="227"/>
+<use xlink:href="#day0" x="574" y="133"/>
+<use xlink:href="#day0" x="559" y="149"/>
+<use xlink:href="#day0" x="544" y="165"/>
+<use xlink:href="#day0" x="529" y="181"/>
+<use xlink:href="#day0" x="514" y="197"/>
+<use xlink:href="#day0" x="499" y="213"/>
+<use xlink:href="#day0" x="484" y="229"/>
+<use xlink:href="#day0" x="605" y="135"/>
+<use xlink:href="#day0" x="590" y="151"/>
+<use xlink:href="#day0" x="575" y="167"/>
+<use xlink:href="#day0" x="560" y="183"/>
+<use xlink:href="#day0" x="545" y="199"/>
+<use xlink:href="#day0" x="530" y="215"/>
+<use xlink:href="#day0" x="515" y="231"/>
+<use xlink:href="#day0" x="636" y="137"/>
+<use xlink:href="#day0" x="621" y="153"/>
+<use xlink:href="#day0" x="606" y="169"/>
+<use xlink:href="#day0" x="591" y="185"/>
+<use xlink:href="#day0" x="576" y="201"/>
+<use xlink:href="#day0" x="561" y="217"/>
+<use xlink:href="#day1" x="546" y="233"/>
+<use xlink:href="#day0" x="667" y="139"/>
+<use xlink:href="#day0" x="652" y="155"/>
+<use xlink:href="#day0" x="637" y="171"/>
+<use xlink:href="#day0" x="622" y="187"/>
+<use xlink:href="#day0" x="607" y="203"/>
+<use xlink:href="#day0" x="592" y="219"/>
+<use xlink:href="#day0" x="577" y="235"/>
+<use xlink:href="#day0" x="698" y="141"/>
+<use xlink:href="#day0" x="683" y="157"/>
+<use xlink:href="#day0" x="668" y="173"/>
+<use xlink:href="#day0" x="653" y="189"/>
+<use xlink:href="#day0" x="638" y="205"/>
+<use xlink:href="#day0" x="623" y="221"/>
+<use xlink:href="#day0" x="608" y="237"/>
+<use xlink:href="#day0" x="729" y="143"/>
+<use xlink:href="#day0" x="714" y="159"/>
+<use xlink:href="#day0" x="699" y="175"/>
+<use xlink:href="#day0" x="684" y="191"/>
+<use xlink:href="#day0" x="669" y="207"/>
+<use xlink:href="#day0" x="654" y="223"/>
+<use xlink:href="#day0" x="639" y="239"/>
+<use xlink:href="#day0" x="760" y="145"/>
+<use xlink:href="#day0" x="745" y="161"/>
+<use xlink:href="#day0" x="730" y="177"/>
+<use xlink:href="#day0" x="715" y="193"/>
+<use xlink:href="#day0" x="700" y="209"/>
+<use xlink:href="#day1" x="685" y="225"/>
+<use xlink:href="#day0" x="670" y="241"/>
+<use xlink:href="#day0" x="791" y="147"/>
+<use xlink:href="#day0" x="776" y="163"/>
+<use xlink:href="#day0" x="761" y="179"/>
+<use xlink:href="#day0" x="746" y="195"/>
+<use xlink:href="#day0" x="731" y="211"/>
+<use xlink:href="#day1" x="716" y="227"/>
+<use xlink:href="#day0" x="701" y="243"/>
+<use xlink:href="#day0" x="822" y="149"/>
+<use xlink:href="#day1" x="807" y="165"/>
+<use xlink:href="#day1" x="792" y="181"/>
+<use xlink:href="#day0" x="777" y="197"/>
+<use xlink:href="#day0" x="762" y="213"/>
+<use xlink:href="#day1" x="747" y="229"/>
+<use xlink:href="#day0" x="732" y="245"/>
+<use xlink:href="#day0" x="853" y="151"/>
+<use xlink:href="#day0" x="838" y="167"/>
+<use xlink:href="#day0" x="823" y="183"/>
+<use xlink:href="#day0" x="808" y="199"/>
+<use xlink:href="#day0" x="793" y="215"/>
+<use xlink:href="#day0" x="778" y="231"/>
+<use xlink:href="#day0" x="763" y="247"/>
+<use xlink:href="#day0" x="884" y="153"/>
+<use xlink:href="#day0" x="869" y="169"/>
+<use xlink:href="#day0" x="854" y="185"/>
+<use xlink:href="#day0" x="839" y="201"/>
+<use xlink:href="#day0" x="824" y="217"/>
+<use xlink:href="#day0" x="809" y="233"/>
+<use xlink:href="#day0" x="794" y="249"/>
+<use xlink:href="#day0" x="915" y="155"/>
+<use xlink:href="#day0" x="900" y="171"/>
+<use xlink:href="#day0" x="885" y="187"/>
+<use xlink:href="#day1" x="870" y="203"/>
+<use xlink:href="#day1" x="855" y="219"/>
+<text x="40" y="292" font-size="18">GitHub contribution levels</text>
+<rect x="733" y="278" width="20" height="16" rx="4" fill="#243859"/>
+<rect x="758" y="278" width="20" height="16" rx="4" fill="#4266da"/>
+<rect x="783" y="278" width="20" height="16" rx="4" fill="#328efa"/>
+<rect x="808" y="278" width="20" height="16" rx="4" fill="#26cde6"/>
+<rect x="833" y="278" width="20" height="16" rx="4" fill="#8bfff0"/>
+<text x="680" y="292" font-size="18">Less</text><text x="870" y="292" font-size="18">More</text></svg>

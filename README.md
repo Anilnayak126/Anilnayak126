@@ -1,244 +1,105 @@
+![Anil Kumar Nayak — Python backend engineer exploring AI applications. Open to work.](assets/banners/anil.svg)
 
-<div align="center">
-    <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/refs/heads/master/images/welcome.png" alt="Anilnayak"/>
-</div>
+## About me
 
-<div align="center">
-    <h1>
-       <img src="https://readme-typing-svg.demolab.com?font=Jetbrains+mono&size=40&duration=4000&color=33FF33&center=true&vCenter=true&width=435&lines=Hey..+I'm+Anil+Nayak;This+is..;..my+Github..;" alt="Typing SVG"/>
-    </h1>
-</div>
+I'm **Anil Kumar Nayak**, a Python backend engineer with about two years of experience, including a paid internship. I build REST APIs, multi-tenant applications and event-driven services on AWS.
 
-<h2 align="center">  Professional Overview </h2>
+**Open to work** · Python backend and AI application engineering
 
-<div align="center">
- <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Anilnayak"/>
-</div>
+**Email me** at [anil.nayak.dev@proton.me](mailto:anil.nayak.dev@proton.me) · [LinkedIn](https://www.linkedin.com/in/anil-kumar-nayak) · [Portfolio](https://anilzportfolio.netlify.app/)
 
-<div align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=33FF33&center=true&vCenter=true&width=900&height=100&lines=Python+Backend+Engineer;FastAPI+%7C+Django+%7C+PostgreSQL;AWS+%7C+Serverless+Architecture;Event-Driven+Systems+%7C+Microservices;Multi-Tenant+Backend+Systems;Cloud+Infrastructure+%7C+CI%2FCD;System+Design+%7C+MLOps+%7C+LLMOps;Open+to+Work" alt="Professional Overview Typing Animation" />
+### What I care about as an engineer
 
-  <svg width="900" height="2" xmlns="http://www.w3.org/2000/svg">
-    <line x1="0" y1="1" x2="900" y2="1" stroke="#33FF33" stroke-width="2" stroke-dasharray="5,5" />
-  </svg>
+**What happens after the API returns?** I enjoy working through the parts of a system that users rarely see. When a request starts a background job, I want to know how it gets queued, what happens if processing fails and how the team can investigate it.
 
-  <div style="max-width: 900px; margin: 20px auto; padding: 20px; background: rgba(51, 255, 51, 0.1); border-radius: 10px; border-left: 4px solid #33FF33;">
-    <p style="font-size: 18px; line-height: 1.6; color: #e0e0e0;">
-      I'm a <strong>Python Backend Engineer</strong> with professional experience building scalable REST APIs, multi-tenant backend systems, serverless applications, and event-driven architectures using Python, FastAPI, Django, SQLAlchemy, and PostgreSQL. I have worked with AWS Lambda, API Gateway, SQS, Dead Letter Queues (DLQs), EventBridge, ECS, ECR, AWS Batch, RDS, and RDS Proxy to build asynchronous processing workflows and reliable cloud-based backend services. My experience also includes AWS infrastructure, IAM database authentication, VPC Endpoints, NAT Gateways, Redis, microservices, Docker, and CI/CD pipelines using GitHub Actions. I'm passionate about system design, clean architecture, and building maintainable, reliable software, with an interest in MLOps, LLMOps, and AI infrastructure.
-    </p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/Open%20to%20Work-2EA44F?style=for-the-badge" alt="Open to Work"/>
-    </p>
-    <p align="center"><strong>Open to Work</strong> — actively seeking Python Backend Engineer and Software Engineer opportunities.</p>
-  </div>
+**Can a user trust the answer?** That question drew me to AI application engineering. In [Nexus](https://github.com/Anilnayak126/nexus-core-rag), I'm exploring how to retrieve the right passage from a document even when the user phrases their question differently. My next focus is evaluating when an assistant should ask for clarification.
 
-</div>
+**How does the software fit into someone's day?** I'm interested in working directly with customers, learning how they use their existing tools and building AI features that solve a specific problem in that workflow.
 
+## Selected projects
 
+<table>
+<tr><td>
 
+**[Nexus Knowledge Engine ↗](https://github.com/Anilnayak126/nexus-core-rag)** · Document retrieval
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+How do you find the right passage when a question uses different words than the source PDF? Nexus combines keyword and vector search, then reranks the candidates before generating an answer.
 
-<div align="center">
+<code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Prometheus</code>
 
-### 🛠️ **Tech Stack & Skills**
+</td></tr>
+<tr><td>
 
-<div align="center">
-   <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zyamqvfu.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
-   <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_qf7l6wzu.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
-</div>
+**[MCP Server ↗](https://github.com/Anilnayak126/MCP-Server)** · In progress
 
-<div align="center">
-   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-   <img src="https://img.shields.io/badge/DRF-DjangoRestFramework-red?style=for-the-badge&logo=django&logoColor=white" alt="Django Rest Framework" />
-   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</div>
+A prototype for connecting AI clients to an existing REST API. It mounts an MCP server alongside user and health routes and registers additional tools.
 
-<div align="center">
-   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-   <img src="https://img.shields.io/badge/MLOps-00A4EF?style=for-the-badge&logo=databricks&logoColor=white" alt="MLOps" />
-   <img src="https://img.shields.io/badge/LLMOps-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLMOps" />
-   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-</div>
-</div>
+<code>Python</code> <code>FastAPI</code> <code>FastApiMCP</code> <code>Docker</code>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+</td></tr>
+<tr><td>
 
-<div align="center">
+**[HuTech E-Commerce ↗](https://github.com/Anilnayak126/HuetchAssessment)** · Technical assessment
 
-### 📊 **GitHub Activity**
+An e-commerce app with a React client and a Django REST API. The backend separates authentication, request handling and data serialization.
 
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/Anilnayak126/Anilnayak126/main.yml?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/Anilnayak126/Anilnayak126?style=for-the-badge)
-![GitHub contributors](https://img.shields.io/github/contributors/Anilnayak126/Anilnayak126?style=for-the-badge)
+<code>Django REST Framework</code> <code>SQLite</code> <code>React</code>
 
-<!--START_SECTION:waka-->
-```text
-Loading weekly coding stats...
-```
-<!--END_SECTION:waka-->
-
-<div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anilnayak126&theme=github_dark" alt="Anilnayak126's GitHub Stats"/>
-</div>
-
-<table align="center" width="100%" height="100%">
-    <tr>
-        <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anilnayak126&theme=github_dark" alt="Anil's GitHub Stats"/></td>
-        <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Anilnayak126&theme=github_dark&utcOffset=10" alt="Productive Time"/></td>
-        <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anilnayak126&theme=github_dark" alt="Repos per Language"/></td>
-        <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Anilnayak126&theme=github_dark" alt="Most Commit Language"/></td>
-    </tr>
-</table>
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anilnayak126&theme=github-compact" alt="Activity Graph" width="90%"/>
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-<div align="center">
-    <img src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" alt="Anilnayak" width="400" />
-    <img src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif" alt="Anilnayak" width="400" />
-    <img align="center" src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" alt="Anilnayak" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-
-<div align="center">
-
-### 📊 **Detailed GitHub Analytics**
-
-<div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anilnayak126&theme=github_dark" alt="Repos per Language" width="49%"/>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Anilnayak126&theme=github_dark" alt="Most Commit Language" width="49%"/>
-</div>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-
-<div align="center">
-
-### 📈 **Contribution Metrics**
-
-<table align="center">
-    <tr>
-        <td align="center">
-            <strong>Total Repositories</strong><br>
-            <img alt="Total Repos" src="https://img.shields.io/badge/dynamic/json?color=33FF33&label=Repositories&query=public_repos&url=https://api.github.com/users/Anilnayak126&style=for-the-badge"/>
-        </td>
-        <td align="center">
-            <strong>GitHub Followers</strong><br>
-            <img alt="Followers" src="https://img.shields.io/github/followers/Anilnayak126?style=for-the-badge&color=33FF33"/>
-        </td>
-        <td align="center">
-            <strong>Total Gists</strong><br>
-            <img alt="Gists" src="https://img.shields.io/badge/dynamic/json?color=33FF33&label=Gists&query=public_gists&url=https://api.github.com/users/Anilnayak126&style=for-the-badge"/>
-        </td>
-    </tr>
+</td></tr>
 </table>
 
-</div>
+## Professional experience
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+I build REST APIs with typed request validation and work on asynchronous processing in AWS. For example, I’ve used SQS and dead-letter queues to isolate failed messages so they can be investigated separately.
 
-<div align="center">
+| Area | Technologies and practices |
+| --- | --- |
+| ![](assets/icons/api.svg) Languages and backend | Python, SQL, FastAPI, Django, Pydantic |
+| ![](assets/icons/data.svg) Data and storage | PostgreSQL, SQLAlchemy, Redis, Amazon RDS, RDS Proxy, S3 |
+| ![](assets/icons/cloud.svg) Cloud infrastructure | AWS Lambda, API Gateway, EventBridge, SQS, ECS, ECR, EC2, Batch |
+| ![](assets/icons/ops.svg) DevOps | Docker, Nginx, GitHub Actions, CI/CD |
+| ![](assets/icons/design.svg) Architecture and practices | System design, distributed systems, multi-tenancy, microservices, event-driven and serverless applications |
 
-### 📈 **Git Commits Analytics**
+## ![](assets/icons/ai.svg) AI application engineering · learning in public
 
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anilnayak126&theme=radical" alt="Git Commits Streak" />
-</div>
+I'm studying how to take a generative AI application from a working demo to a service a customer can depend on.
 
-</div>
+**Reference architecture** · A design I'm exploring for a knowledge assistant.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+![A request passes through API Gateway and FastAPI to an agent router. It can call an LLM, use MCP tools or search pgvector before returning a response. AWS identity controls, guardrails and tracing support the flow.](assets/architecture/request.svg)
 
-<div align="center">
+| Learning area | What I'm exploring |
+| --- | --- |
+| LLM integration and retrieval | Prompt engineering, embeddings, vector databases and retrieval-augmented generation (RAG) with LangChain |
+| Agentic systems | Tool access through Model Context Protocol (MCP), multi-agent coordination with LangGraph and Google ADK |
+| Deployment and observability | Production deployment on Amazon Bedrock and AgentCore, LLM evaluation and tracing with Langfuse, service metrics with Prometheus and Grafana |
 
-### 🐍 **Git Commits Snake Game**
+**Why Forward Deployed Engineering interests me**
 
-![snake gif](https://github.com/Anilnayak126/Anilnayak126/blob/output/github-snake-dark.svg)
-</div>
+I want to work directly with enterprise customers to understand where a workflow breaks down. For a support team, that could mean finding out which questions take the longest to answer, integrating retrieval with their existing tools, then measuring answer quality and latency after cloud deployment.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+## GitHub activity
 
-<div align="center">
+[![Stars received, pull requests authored and merged, active days and contribution streaks](assets/generated/stats.svg)](https://github.com/Anilnayak126?tab=repositories)
 
-### 🏆 **GitHub Achievements**
+[Public repositories](https://github.com/Anilnayak126?tab=repositories) · [All pull requests](https://github.com/pulls?q=is%3Apr+author%3AAnilnayak126) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AAnilnayak126+is%3Amerged)
 
-<p align="center">
-    <img src="https://komarev.com/ghpvc/?username=anilnayak126&label=Profile%20views&color=0e75b6&style=flat" alt="anilnayak126" />
-</p>
+Stars count public repositories I own, excluding forks. Streaks count consecutive contribution days within the last year.
 
-<p align="center">
-    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=Anilnayak126&theme=radical&row=1&column=6" alt="GitHub Trophies"/>
-</p>
+### GitHub trophies
 
-</div>
+[![Public GitHub achievements](assets/generated/trophies.svg)](https://github.com/Anilnayak126?tab=achievements)
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
+### Contribution calendar · 26 weeks
 
-<div align="center">
+[![Isometric contribution calendar for the last 26 calendar weeks, including the current week. Taller, brighter columns indicate higher GitHub activity levels.](assets/generated/activity.svg)](https://github.com/Anilnayak126)
 
-### 💻 **Development Environment**
+## Get in touch
 
-<p align="center">
-    <img src="https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=33FF33" alt="Linux"/>
-    <img src="https://img.shields.io/badge/Editor-VSCode-informational?style=flat&logo=visual-studio-code&logoColor=white&color=33FF33" alt="VSCode"/>
-    <img src="https://img.shields.io/badge/Terminal-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=33FF33" alt="Bash"/>
-    <img src="https://img.shields.io/badge/Version%20Control-Git-informational?style=flat&logo=git&logoColor=white&color=33FF33" alt="Git"/>
-</p>
+Have a backend role, an AI integration challenge or feedback on one of my projects? **[Email me at anil.nayak.dev@proton.me](mailto:anil.nayak.dev@proton.me)**.
 
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-
-<div align="center">
-
-### 📞 **Contact Me**
-
-**Feel free to get in touch through any platform below:**
-
-<p align="center">
-    <a href="mailto:anil.nayak.dev@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"></a> 
-    <a href="https://www.linkedin.com/in/anil-kumar-nayak"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="https://github.com/Anilnayak126"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> 
-    <a href="https://anilzportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a> 
-    <a href="https://medium.com/@nayakanil43603"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a> 
-    <a href="https://www.hackerrank.com/nayakanil43603"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
-    <a href="https://discord.gg/your-discord-invite-link"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-</p>
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Anilnayak126's GitHub Stats"/>
-
-<div align="center">
-
-### ☕ **Support My Work**
-
-<p align="center">
-    <a href="https://buymeacoffee.com/anilnayak"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"></a>
-</p>
-</div>
-
-<div align="center">
-    <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" alt="Anilnayak" width="1000px"/>
-</div>
-
-<div align="center">
-
-### Looking forward to collaborating with you! 🚀 
-</div>
+| Find me online | Links |
+| --- | --- |
+| Work and projects | [LinkedIn](https://www.linkedin.com/in/anil-kumar-nayak) · [Portfolio](https://anilzportfolio.netlify.app/) · [GitHub](https://github.com/Anilnayak126) |
+| Writing and coding | [Medium](https://medium.com/@nayakanil43603) · [HackerRank](https://www.hackerrank.com/nayakanil43603) |
+| Support my work | [Buy Me a Coffee](https://buymeacoffee.com/anilnayak) |

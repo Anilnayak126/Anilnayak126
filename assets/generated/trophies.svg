@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180">
+<defs>
+<linearGradient id="ice" x2="1" y2="1"><stop stop-color="#89faff"/><stop offset=".55" stop-color="#328efa"/><stop offset="1" stop-color="#8254ff"/></linearGradient>
+</defs>
+<rect width="960" height="180" rx="22" fill="#081329"/>
+<g transform="translate(120 69)">
+<path d="M-27 24L-37 55-20 48-11 59 0 30 11 59 20 48 37 55 27 24Z" fill="url(#ice)"/>
+<path d="M0-49L43-25V25L0 49-43 25V-25Z" fill="#142950" stroke="url(#ice)" stroke-width="3"/>
+<circle r="32" fill="#081329" stroke="#328efa"/>
+<path d="M-8 10V-10M-12-6l4-4 4 4M8 10V0Q8-6 2-6H0M4 6l4 4 4-4" transform="scale(1.45)" fill="none" stroke="#89faff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text y="89" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="24" fill="#ecfaff">Pull Shark</text></g>
+<g transform="translate(360 69)">
+<path d="M-27 24L-37 55-20 48-11 59 0 30 11 59 20 48 37 55 27 24Z" fill="url(#ice)"/>
+<path d="M0-49L43-25V25L0 49-43 25V-25Z" fill="#142950" stroke="url(#ice)" stroke-width="3"/>
+<circle r="32" fill="#081329" stroke="#328efa"/>
+<path d="M0-13L4-4 14-4 6 3 9 13 0 7-9 13-6 3-14-4-4-4Z" transform="scale(1.45)" fill="none" stroke="#89faff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text y="89" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="24" fill="#ecfaff">Starstruck</text></g>
+<g transform="translate(600 69)">
+<path d="M-27 24L-37 55-20 48-11 59 0 30 11 59 20 48 37 55 27 24Z" fill="url(#ice)"/>
+<path d="M0-49L43-25V25L0 49-43 25V-25Z" fill="#142950" stroke="url(#ice)" stroke-width="3"/>
+<circle r="32" fill="#081329" stroke="#328efa"/>
+<path d="M3-14L-10 2H0L-3 14 11-3H1Z" transform="scale(1.45)" fill="none" stroke="#89faff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text y="89" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="24" fill="#ecfaff">Quickdraw</text></g>
+<g transform="translate(840 69)">
+<path d="M-27 24L-37 55-20 48-11 59 0 30 11 59 20 48 37 55 27 24Z" fill="url(#ice)"/>
+<path d="M0-49L43-25V25L0 49-43 25V-25Z" fill="#142950" stroke="url(#ice)" stroke-width="3"/>
+<circle r="32" fill="#081329" stroke="#328efa"/>
+<path d="M-11 9L10-10M-4-10H10V4" transform="scale(1.45)" fill="none" stroke="#89faff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text y="89" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="24" fill="#ecfaff">YOLO</text></g>
+</svg>

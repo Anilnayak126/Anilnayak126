@@ -1,0 +1,43 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" font-family="Arial, sans-serif" fill="#eef8ff">
+<defs>
+<radialGradient id="sky" cx="77%" cy="46%" r="69%"><stop stop-color="#163b7c"/><stop offset=".48" stop-color="#101e42"/><stop offset="1" stop-color="#070f23"/></radialGradient>
+<linearGradient id="ice" x2="1" y2="1"><stop stop-color="#95ffff"/><stop offset=".45" stop-color="#209dfa"/><stop offset="1" stop-color="#8254ff"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#365bb2"/><stop offset="1" stop-color="#111938"/></linearGradient>
+<pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 16L32 0 64 16 32 32Z" fill="none" stroke="#69baff" opacity=".12"/></pattern>
+<g id="chip" stroke-linejoin="round" stroke-width="1.3">
+<path d="M-100 0V14L0 64 100 14V0" fill="url(#glass)" stroke="#5286ee"/>
+<path d="M-100 0L0-50 100 0 0 50Z" fill="#182e65" stroke="#88daff"/>
+<path d="M-84 0L0-42 84 0 0 42Z" fill="url(#ice)" opacity=".35"/>
+<path d="M-80 16l20 10m4 2 5 2" stroke="#6effff" stroke-width="3"/></g>
+</defs>
+<rect width="960" height="386" rx="22" fill="url(#sky)"/>
+<rect x="1" y="1" width="958" height="384" rx="22" fill="url(#grid)"/>
+<text x="32" y="43" font-size="16" letter-spacing="3" fill="#89faff">REFERENCE   /   REQUEST PATH</text>
+<g fill="none" stroke="#62dcff" stroke-width="2">
+<path d="M78 111H870M606 180V198H510H306V246M510 198H714V246M510 198V246" stroke-dasharray="7 5"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="5s" repeatCount="indefinite"/></path>
+<path d="M167 105l8 6-8 6m177-12 8 6-8 6m192-12 8 6-8 6m179-12 8 6-8 6"/></g><g transform="translate(80 111)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">→</text>
+<text y="61" font-size="21" font-weight="bold">Request</text></g><g transform="translate(257 111)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">◆</text>
+<text y="61" font-size="21" font-weight="bold">API Gateway</text></g><g transform="translate(420 111)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">{ }</text>
+<text y="61" font-size="21" font-weight="bold">FastAPI</text></g><g transform="translate(606 111)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">⑂</text>
+<text y="61" font-size="21" font-weight="bold">Agent router</text></g><g transform="translate(870 111)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">✓</text>
+<text y="61" font-size="21" font-weight="bold">Response</text></g><g transform="translate(306 246)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">✦</text>
+<text y="61" font-size="21" font-weight="bold">LLM</text></g><g transform="translate(510 246)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">+</text>
+<text y="61" font-size="21" font-weight="bold">MCP tools</text></g><g transform="translate(714 246)" text-anchor="middle">
+<use xlink:href="#chip" transform="scale(.53)"/><use xlink:href="#chip" transform="translate(0 -12) scale(.53)"/>
+<text y="-6" font-size="18" font-weight="bold">≡</text>
+<text y="61" font-size="21" font-weight="bold">Vector search</text></g><rect x="26" y="331" width="908" height="39" rx="12" fill="#142950" stroke="#365590"/>
+<text x="480" y="357" text-anchor="middle" font-size="19" fill="#beebff">AWS    /    Identity and guardrails     •     PostgreSQL + pgvector     •     Traces and metrics</text></svg>
