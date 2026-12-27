@@ -37,7 +37,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download "$GITHUB_RUN_ID" --name calendar --dir assets/generated
+          mkdir -p /tmp/profile-calendar
+          gh run download "$GITHUB_RUN_ID" --name calendar --dir /tmp/profile-calendar
+          install -m 0644 /tmp/profile-calendar/activity.svg assets/generated/activity.svg
+          install -m 0644 /tmp/profile-calendar/stats.svg assets/generated/stats.svg
+          install -m 0644 /tmp/profile-calendar/trophies.svg assets/generated/trophies.svg
           git add assets/generated/activity.svg assets/generated/stats.svg assets/generated/trophies.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
