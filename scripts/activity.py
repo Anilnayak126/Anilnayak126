@@ -4,7 +4,9 @@ from html import escape
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+import os
 
 
 COLORS = ["#243859", "#4266da", "#328efa", "#26cde6", "#8bfff0"]
@@ -55,8 +57,19 @@ def render(days):
 
 
 def github(path):
-    with urlopen("https://api.github.com/" + path, timeout=25) as response:
-        return json.load(response)
+    headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request("https://api.github.com/" + path, headers=headers)
+    try:
+        with urlopen(request, timeout=25) as response:
+            return json.load(response)
+    except HTTPError as error:
+        if error.code == 403 or error.code == 429:
+            reset = error.headers.get("X-RateLimit-Reset", "unknown")
+            raise RuntimeError(f"GitHub API rate limit exceeded (HTTP {error.code}, reset epoch {reset}).") from error
+        raise
 
 
 def public_metrics():
